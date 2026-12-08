@@ -609,7 +609,7 @@ process_table(monitoring_indicators, "pin_community_code")
 process_table(monitoring_indicators, "census_sex")
 process_table(monitoring_indicators, c("pin_community_code","census_sex"))
 
-
+#There are also other function for automation that are not included in this file
 
 
 

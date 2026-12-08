@@ -610,6 +610,23 @@ process_table(monitoring_indicators, "census_sex")
 process_table(monitoring_indicators, c("pin_community_code","census_sex"))
 
 #There are also other function for automation that are not included in this file
+output_table <- process_table(monitoring_indicators, 
+              c("pin_community_code",
+                "census_sex",
+                "census_age_grp"))
+
+output_table2 <- process_table(monitoring_indicators, 
+                              c("pin_community_code",
+                                "census_block_number",
+                                "census_sex",
+                                "census_age_grp"))
+
+#save the output
+write_xlsx(output_table,
+           "outputs/tables/Indicators_table_by_com_sex_agegrp.xlsx")
+
+write_xlsx(output_table2,
+           "outputs/tables/Indicators_table_by_com_block_sex_agegrp.xlsx")
 
 
 
